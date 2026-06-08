@@ -1,0 +1,17 @@
+
+__pycache__/
+*.pyc
+
+.streamlit/
+
+reports/*.pdf
+
+models/roberta_model/
+
+venv/
+.venv/
+
+.env
+
+*.log
+
